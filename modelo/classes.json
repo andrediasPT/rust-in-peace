@@ -1,18 +1,300 @@
 {
   "classes": [
-    "Amolgadela",
-    "Farol_Partido",
-    "Peca_em_Falta",
-    "Rasgao",
     "Risco",
-    "Vidro_Partido"
+    "Vidro_Partido",
+    "Amolgadela",
+    "Peca_em_Falta",
+    "Rasgao+Risco",
+    "Amolgadela+Risco",
+    "Farol_Partido",
+    "Rasgao",
+    "Amolgadela+Rasgao+Risco",
+    "Farol_Partido+Risco",
+    "Peca_em_Falta+Risco",
+    "Farol_Partido+Rasgao+Risco",
+    "Amolgadela+Rasgao",
+    "Peca_em_Falta+Amolgadela",
+    "Vidro_Partido+Amolgadela",
+    "Farol_Partido+Amolgadela+Rasgao+Risco",
+    "Farol_Partido+Amolgadela+Risco",
+    "Peca_em_Falta+Amolgadela+Risco",
+    "Farol_Partido+Rasgao",
+    "Peca_em_Falta+Amolgadela+Rasgao+Risco",
+    "Peca_em_Falta+Rasgao+Risco",
+    "Peca_em_Falta+Rasgao",
+    "Farol_Partido+Amolgadela",
+    "Farol_Partido+Amolgadela+Rasgao",
+    "Peca_em_Falta+Amolgadela+Rasgao",
+    "Vidro_Partido+Risco"
   ],
-  "nomes_legiveis": {
-    "Amolgadela": "Amolgadela",
-    "Farol_Partido": "Farol partido",
-    "Peca_em_Falta": "Peça em falta",
-    "Rasgao": "Rasgão",
-    "Risco": "Risco",
-    "Vidro_Partido": "Vidro partido"
-  }
+  "nomes_classes": [
+    "Risco",
+    "Vidro partido",
+    "Amolgadela",
+    "Peça em falta",
+    "Rasgão + Risco",
+    "Amolgadela + Risco",
+    "Farol partido",
+    "Rasgão",
+    "Amolgadela + Rasgão + Risco",
+    "Farol partido + Risco",
+    "Peça em falta + Risco",
+    "Farol partido + Rasgão + Risco",
+    "Amolgadela + Rasgão",
+    "Peça em falta + Amolgadela",
+    "Vidro partido + Amolgadela",
+    "Farol partido + Amolgadela + Rasgão + Risco",
+    "Farol partido + Amolgadela + Risco",
+    "Peça em falta + Amolgadela + Risco",
+    "Farol partido + Rasgão",
+    "Peça em falta + Amolgadela + Rasgão + Risco",
+    "Peça em falta + Rasgão + Risco",
+    "Peça em falta + Rasgão",
+    "Farol partido + Amolgadela",
+    "Farol partido + Amolgadela + Rasgão",
+    "Peça em falta + Amolgadela + Rasgão",
+    "Vidro partido + Risco"
+  ],
+  "danos": [
+    "Peca_em_Falta",
+    "Vidro_Partido",
+    "Farol_Partido",
+    "Amolgadela",
+    "Rasgao",
+    "Risco"
+  ],
+  "nomes_danos": [
+    "Peça em falta",
+    "Vidro partido",
+    "Farol partido",
+    "Amolgadela",
+    "Rasgão",
+    "Risco"
+  ],
+  "matriz_classes_danos": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "descodificacao": {
+    "modo": "marginal",
+    "limiar": 0.5083333333333333
+  },
+  "limiares_por_dano": [
+    0.35,
+    0.65,
+    0.5,
+    0.55,
+    0.55,
+    0.45
+  ],
+  "lista": "B_mais_grave",
+  "grave": "media",
+  "tta": false,
+  "formato": "tflite"
 }
