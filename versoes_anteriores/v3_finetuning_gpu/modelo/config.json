@@ -1,0 +1,56 @@
+{
+  "versao": 3,
+  "tamanho_imagem": 224,
+  "features": "EfficientNetB0+MobileNetV3Large",
+  "n_classes": 26,
+  "fine_tuning": {
+    "base": "EfficientNetB0+MobileNetV3Large",
+    "parametros": 9289699,
+    "parametros_treinaveis_ft": 8718016,
+    "camadas_descongeladas": 214,
+    "epocas_cabecas": 6,
+    "epocas_ft": 10,
+    "paragem": "metricas",
+    "epoca_ft_escolhida": 7,
+    "tempo_treino_s": 595.3,
+    "lote": 16
+  },
+  "descodificacao": {
+    "lista": "B_mais_grave",
+    "grave": "media",
+    "limiares": [
+      0.25,
+      0.65,
+      0.45,
+      0.45,
+      0.55,
+      0.55
+    ],
+    "tta": false
+  },
+  "formato": "tflite_int8",
+  "metricas_teste": {
+    "Todos_Jaccard": 0.6631,
+    "Todos_acerto_exato": 0.4417,
+    "Todos_F1_macro_por_dano": 0.7343,
+    "Todos_recall_danos": 0.7272,
+    "Todos_precisao_danos": 0.7125,
+    "Grave_accuracy": 0.7032,
+    "Grave_F1_macro": 0.7043,
+    "Danos_previstos_por_imagem": 1.6639
+  },
+  "metricas_teste_referencia_grave": {
+    "Todos_Jaccard": 0.5651,
+    "Todos_recall_danos": 0.4699,
+    "Todos_precisao_danos": 0.766,
+    "Todos_F1_macro_por_dano": 0.6186,
+    "Todos_acerto_exato": 0.4134,
+    "Grave_accuracy": 0.6927,
+    "Grave_F1_macro": 0.6913,
+    "Danos_previstos_por_imagem": 1.0
+  },
+  "parametros_total": 9289699,
+  "latencia_1_imagem_ms": 10.4,
+  "versao_tensorflow": "2.18.1",
+  "data": "2026-12-04 20:59"
+}

@@ -36,9 +36,10 @@ VERSOES = {PRINCIPAL: os.path.join(PASTA_APP, 'modelo')}
 for pasta, nome in [('v3_finetuning_gpu', 'v3 - fine-tuning na GPU'), ('v2_duas_cabecas', 'v2 - duas cabeças'),
                     ('v1_combinacoes', 'v1 - combinações (1 cabeça)'),
                     ('meta3_um_dano', 'Meta 3 - só um dano por foto (entregue)')]:
-    p = os.path.join(PASTA_APP, '..', 'versoes_anteriores', pasta, 'modelo')
-    if os.path.exists(os.path.join(p, 'classes.json')):
-        VERSOES[nome] = os.path.abspath(p)
+    for raiz in (PASTA_APP, os.path.join(PASTA_APP, '..')):   # ao lado do app.py (GitHub) ou acima (pasta da experiencia)
+        p = os.path.join(raiz, 'versoes_anteriores', pasta, 'modelo')
+        if os.path.exists(os.path.join(p, 'classes.json')) and nome not in VERSOES:
+            VERSOES[nome] = os.path.abspath(p)
 st.set_page_config(page_title='Rust in Peace - Todos os danos', page_icon='🚗', layout='wide')
 
 
