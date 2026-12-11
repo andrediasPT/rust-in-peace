@@ -115,6 +115,8 @@ def grafico_danos(marg, sel, nomes, limiar=None):
     df = pd.DataFrame({'Dano': nomes, 'Probabilidade': marg, 'Previsto': sel})
     if limiar is not None:
         df['Limiar'] = np.broadcast_to(np.asarray(limiar, float), (len(nomes),))
+    df = df[(df['Probabilidade'] >= 0.005) | df['Previsto']]     # tira os danos com 0% (nao vistos)
+    nomes = df['Dano'].tolist()
     df['Texto'] = (100 * df['Probabilidade']).map(lambda v: f'{v:.0f}%')
     base = alt.Chart(df).encode(
         y=alt.Y('Dano:N', sort=nomes, title=None),
